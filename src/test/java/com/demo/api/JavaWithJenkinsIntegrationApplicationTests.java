@@ -12,7 +12,7 @@ class JavaWithJenkinsIntegrationApplicationTests {
 
     public static Logger logger = LoggerFactory.getLogger(JavaWithJenkinsIntegrationApplicationTests.class);
     @Test
-    void contextLoads() {
+     contextLoads() {
         logger.info("Testcase executing..");
         logger.info("Testcase executing second..");
         assertEquals(true, true);
