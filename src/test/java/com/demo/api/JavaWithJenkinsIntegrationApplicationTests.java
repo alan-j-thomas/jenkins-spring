@@ -14,6 +14,7 @@ class JavaWithJenkinsIntegrationApplicationTests {
     @Test
     void contextLoads() {
         logger.info("Testcase executing..");
+        logger.info("Testcase executing second..");
         assertEquals(true, true);
     }
 
